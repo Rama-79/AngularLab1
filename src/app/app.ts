@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { Studentcard } from './studentcard/studentcard';
+import { CourseCard } from './course-card/course-card';
+import { RouterOutlet } from '@angular/router';
 
 @Component({
-  imports: [Studentcardgit init],
+  imports: [Studentcard, CourseCard, RouterOutlet],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
@@ -11,4 +12,3 @@ import { Studentcard } from './studentcard/studentcard';
 export class App {
   protected readonly title = signal('lecAngular');
 }
-

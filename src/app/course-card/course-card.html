@@ -1,0 +1,23 @@
+<div class="card">
+  <h2>{{ Coursename }}</h2>
+
+  <img [src]="image" alt="Course Image" width="250" />
+
+  <div class="input-group">
+    <label>Enter your name: </label>
+    <input type="text" (input)="EnterName($event)" />
+  </div>
+
+  @if (Studentname.trim() !== '') {
+    <p>Welcome, {{ Studentname }}</p>
+  } @else {
+    <p>Please enter your name</p>
+  }
+
+  <h3>Course Topics</h3>
+  <ul>
+    @for (topic of Coursetopics; track topic) {
+      <li>{{ topic }}</li>
+    }
+  </ul>
+</div>

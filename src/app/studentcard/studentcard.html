@@ -1,15 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
-<h1>Student Card</h1>
-  <h2>Student Name: Rama Yaha</h2>
-  <h2>ID Number :0514846512</h2>
-  <h2>Major :Computer Science</h2>
 
-</body>
-</html>
+<h1>Student Card</h1>
+
+@if (isActive) {
+  <h2>Student Name: {{name}}</h2>
+  <h2>ID Number :{{ID}}</h2>
+  <h2>Major :{{major}}</h2>
+  <p>Age:{{age}}</p>
+  <p>Salary:{{Salary}}</p>
+}
+  <!-- <img src="nature.jpg" alt=""> -->
+   <img [src]="image" alt="">
+
+
+<button style="display: block; width: 200px; margin-top: 20px;" (click)="changedAge()">Click the button</button><!-- <input type="text" (keyup)="ShowTheKey($event)" > -->
+<input type="text" style="display: block; margin-top: 20px; " (input)="setSalary($event)">
+<button (click)="showStudent()" style="display: block; margin-top: 20px;">show Data</button>
+
+<h3 style="margin-top: 40px;">My Skills</h3>
+
+
+<ul>
+  @for(skill of Skill; track Skill)
+  {
+    <li>{{skill}}</li>
+  }
+</ul>
+
